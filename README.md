@@ -65,7 +65,7 @@ A family of open specifications for the answer-engine era. Each spec is a self-c
 | **[Prompt Provenance](https://github.com/mizcausevic-dev/prompt-provenance-spec)** | Versioned, lineaged, reviewable LLM prompt records |
 | [Agent Cards](https://github.com/mizcausevic-dev/agent-cards-spec) | Declarative agent capability and refusal disclosure |
 | [AI Evidence Format](https://github.com/mizcausevic-dev/ai-evidence-format-spec) | Structured citations that travel with LLM-generated claims |
-| [MCP Tool Cards](https://github.com/mizcausevic-dev/mcp-tool-card-spec) | Per-tool disclosure layered on Model Context Protocol servers |
+| [MCP Tool Cards](https://toolcards.kineticgain.com/) | Per-tool disclosure layered on Model Context Protocol servers |
 
 ---
 
